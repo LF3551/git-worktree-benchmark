@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "Five Git Worktrees Cost 33 MB. Their node_modules Cost 1.1 GB. — Reproducible Benchmark (git-worktree-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/git-worktree-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/programming/git-worktree-what-it-copies-shares-breaks"
+license: MIT
+date-released: "2026-12-25"
+preferred-citation:
+  type: article
+  title: "Five Git Worktrees Cost 33 MB. Their node_modules Cost 1.1 GB."
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/programming/git-worktree-what-it-copies-shares-breaks"
